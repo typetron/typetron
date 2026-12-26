@@ -2,7 +2,7 @@
 	"name": "@typetron/typetron",
 	"description": "Modern Node.js framework for backend apps written in Typescript",
 	"license": "MIT",
-	"version": "0.5.46",
+	"version": "0.5.51",
 	"author": {
 		"email": "ionel@typetron.org",
 		"name": "Ionel Lupu"
@@ -22,7 +22,7 @@
 		"@swc-node/register": "^1.11.1",
 		"@swc/cli": "^0.8.2",
 		"@swc/core": "^1.13.5",
-		"@typetron/framework": "~0.5.46",
+		"@typetron/framework": "~0.5.51",
 		"dotenv": "^17.1.0",
 		"reflect-metadata": "^0.2.2",
 		"tsconfig-paths": "^4.2.0"
